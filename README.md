@@ -34,3 +34,7 @@ MIT - Projekt w celach portfolio/edukacyjnych.
 ---
 ### Autor
 **MaXDev-CATHODE** - [GitHub](https://github.com/MaXDev-CATHODE)
+
+---
+
+Zbudowane przez **Sentinel Audit Systems** — studio inżynierskie stron, aplikacji i integracji: [sentinel-systems.pl](https://sentinel-systems.pl/)
